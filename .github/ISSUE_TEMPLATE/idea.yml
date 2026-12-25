@@ -1,0 +1,15 @@
+name: Idea · 제안
+description: Something that would make the app more useful · 있으면 좋을 기능
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do · 무엇을 하려고 하나요
+      description: The situation helps more than the solution. 해결 방법보다 상황을 알려 주시면 더 도움이 됩니다.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea · 생각한 방법

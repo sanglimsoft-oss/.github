@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem · 보안 문제
+    url: https://github.com/sanglimsoft-oss/.github/blob/main/SECURITY.md
+    about: Please report it privately by email. 공개 이슈 대신 메일로 알려 주세요.
