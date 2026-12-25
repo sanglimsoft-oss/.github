@@ -1,0 +1,51 @@
+# SanglimSoft Open Source
+
+Open-source mobile apps by [SanglimSoft](https://sanglimsoft.com/), an independent software studio in Korea.
+
+상림소프트가 만드는 오픈소스 모바일 앱을 모아 둔 곳입니다.
+
+## Apps in development · 개발 중
+
+These apps are being built in the open and are not in the stores yet. Licensed under Apache-2.0.
+
+아직 만드는 중이며 스토어에는 없습니다. 라이선스는 Apache-2.0입니다.
+
+| App | 한국어 이름 | What it does |
+|---|---|---|
+| [AR Tape Measure](https://github.com/sanglimsoft-oss/artape) | AR 줄자 | Measures lengths and areas with the camera |
+| [Cross Stitch Log](https://github.com/sanglimsoft-oss/crossstitch) | 십자수 도안 진행표 | Tracks progress on cross-stitch patterns |
+| [Day Count Widget](https://github.com/sanglimsoft-oss/daycounter) | 날짜 카운터 & 위젯 | Counts the days since or until a date, with home screen widgets |
+| [Diamond Painting](https://github.com/sanglimsoft-oss/diamondpainting) | 보석십자수 색칠 | Diamond painting by number |
+| [Flowchart Maker](https://github.com/sanglimsoft-oss/flowchart) | 순서도 & 다이어그램 | Draws flowcharts and diagrams |
+| [Game Score Board](https://github.com/sanglimsoft-oss/scoreboard) | 게임 점수판 | Keeps score for board and card games with any number of players |
+| [Garden Bed Plan](https://github.com/sanglimsoft-oss/gardenplan) | 텃밭 설계 & 파종표 | Plans garden beds and sowing dates |
+| [Logo Maker](https://github.com/sanglimsoft-oss/logomaker) | 로고 만들기 | Makes simple logos and exports them as PNG, SVG and PDF |
+| [Meme Text Editor](https://github.com/sanglimsoft-oss/memetext) | 밈 문구 편집기 | Adds captions to your own pictures |
+| [Pattern Wallpaper](https://github.com/sanglimsoft-oss/patternwallpaper) | 패턴 배경화면 | Turns cut-outs from your photos into repeating wallpapers |
+| [RPG Map Maker](https://github.com/sanglimsoft-oss/rpgmap) | TRPG 지도 만들기 | Draws tile maps for tabletop role-playing games |
+| [Shopping List](https://github.com/sanglimsoft-oss/shoppinglist) | 장보기 목록 | Shopping lists that understand pasted text |
+| [Slow Down Music](https://github.com/sanglimsoft-oss/musictempo) | 음악 속도 & 음정 | Changes the speed and pitch of music for practice |
+| [Storyboard Maker](https://github.com/sanglimsoft-oss/storyboard) | 스토리보드 & 플립북 | Storyboards and flip-book animation |
+| [Study Focus Timer](https://github.com/sanglimsoft-oss/studytimer) | 공부 & 집중 타이머 | Study and focus timer with daily, weekly and monthly statistics |
+| [Time Lapse Camera](https://github.com/sanglimsoft-oss/timelapse) | 타임랩스 카메라 | Time-lapse camera that survives interruptions |
+| [Video to GIF](https://github.com/sanglimsoft-oss/videotogif) | 동영상 GIF 만들기 | Makes GIFs from videos and photos |
+| [Voice Changer](https://github.com/sanglimsoft-oss/voicechanger) | 음성 변조 녹음기 | Records your voice and applies effects |
+| [Wall Paint Tester](https://github.com/sanglimsoft-oss/wallpaint) | 벽 색 미리보기 | Previews a new wall color on a photo of your room |
+| [White Noise Tone](https://github.com/sanglimsoft-oss/whitenoise) | 백색소음 & 주파수 | White noise, sleep sounds and tones |
+| [XLSX & CSV Viewer](https://github.com/sanglimsoft-oss/sheetviewer) | 스프레드시트 뷰어 | Opens XLSX and CSV files |
+
+## Retired apps · 은퇴한 앱
+
+No longer maintained. The code stays available for anyone who finds it useful.
+
+더 이상 관리하지 않지만 코드는 누구나 쓸 수 있게 남겨 둡니다.
+
+| App | What it does | License |
+|---|---|---|
+| [DB Linker](https://github.com/sanglimsoft-oss/db-linker) | Mobile client for Supabase and Pinecone databases, with an optional AI chat | MIT |
+
+## Good to know
+
+- Bug reports are welcome in each repository's issues. We do not accept pull requests at the moment.
+- The licenses cover the code. The SanglimSoft name, app names, icons and logos are not included.
+- Contact: support@sanglimsoft.com
