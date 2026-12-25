@@ -6,9 +6,9 @@ Open-source mobile apps by [SanglimSoft](https://sanglimsoft.com/), an independe
 
 ## Apps · 앱
 
-Licensed under Apache-2.0, except DB Linker (MIT). Store releases are being prepared.
+The source code is free to use, modify and redistribute under Apache-2.0; DB Linker uses the MIT license. App Store and Google Play releases are on the way.
 
-라이선스는 Apache-2.0이며 DB Linker만 MIT입니다. 스토어 출시는 준비 중입니다.
+소스 코드는 Apache-2.0 라이선스에 따라 누구나 사용하고 수정하고 배포할 수 있습니다. DB Linker에는 MIT 라이선스가 적용됩니다. App Store와 Google Play 출시도 준비하고 있습니다.
 
 | App | 한국어 이름 | What it does |
 |---|---|---|
